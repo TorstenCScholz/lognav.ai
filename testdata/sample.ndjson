@@ -1,0 +1,3 @@
+{"event_id":"evt-1","ts":"2026-04-22T14:00:00Z","service":"api","env":"local","level":"info","message":"request started","request_id":"req-1","action_id":"act-1","phase":"start","seq":1}
+{"event_id":"evt-2","ts":"2026-04-22T14:00:01Z","service":"api","env":"local","level":"warn","message":"retrying downstream call","request_id":"req-1","action_id":"act-1","component":"payments","op":"charge","seq":2,"attempt":1}
+{"event_id":"evt-3","ts":"2026-04-22T14:00:02Z","service":"api","env":"local","level":"error","message":"payment failed","request_id":"req-1","action_id":"act-1","entity_id":"order-9","component":"payments","op":"charge","phase":"failed","seq":3,"error_kind":"PaymentDeclined"}
